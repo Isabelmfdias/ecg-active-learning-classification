@@ -90,6 +90,7 @@ The original academic code has been preserved. The exact dependency versions use
 - [DeepECG — Original implementation](https://github.com/ismorphism/DeepECG)
 - [Pyakillya et al. (2017) — Deep Learning for ECG Classification](https://doi.org/10.1088/1742-6596/913/1/012004)
 - [PhysioNet/Computing in Cardiology Challenge 2017](https://physionet.org/content/challenge-2017/1.0.0/)
+- The original DeepECG implementation is distributed under the MIT License. The original copyright and license notice are preserved in `LICENSE-DeepECG`.
 
 ## Disclaimer
 
