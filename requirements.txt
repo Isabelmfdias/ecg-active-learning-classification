@@ -1,1 +1,7 @@
-
+numpy
+pandas
+scipy
+scikit-learn
+tensorflow
+keras
+matplotlib
