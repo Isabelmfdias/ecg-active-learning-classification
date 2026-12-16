@@ -78,6 +78,7 @@ To run the project:
 4. Execute the corresponding Python script.
 
 The original academic code has been preserved. The exact dependency versions used during the original experiments are not specified.
+The original passive learning notebook is no longer available. However, the complete passive learning implementation is preserved in `src/CNN_ECG_PL.py`, and the original experimental results are documented in the project report.
 
 ## Authors
 
